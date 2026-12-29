@@ -225,7 +225,7 @@ dialog::backdrop{background:var(--nau)}
 .lat2 span{min-width:min(300px,46vw)}
 .kx .chua{padding:82px 28px 24px;display:flex;flex-direction:column}
 .kx h2{font-size:clamp(28px,2.5vw,38px);line-height:1.12;color:#fff}.kx h2:focus{outline:0}
-.kx .y{margin-top:12px;font-size:16px}
+.kx .y{margin-top:12px;font-size:16px}.kx .y:empty{display:none}
 .kx .n{margin-top:18px;font-size:15px;line-height:1.6}.kx .n b{display:block}
 .trich{margin-top:22px;background:#fff;color:var(--nau);padding:18px 20px 20px;font-size:15px}
 .trich p+p{margin-top:9px}.trich b{display:block;font-size:13px}
@@ -270,7 +270,6 @@ dialog::backdrop{background:var(--nau)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 /* tên không dấu: hai dòng sát nhau hơn, cả khối nằm giữa mép trên và hàng poster */
 .mo{--f:min(17vw,35vh)}.mo h1{line-height:.88;top:calc(50% - 1.318*var(--f))}.mo .nghe{top:calc(50% - .3045*var(--f))}.mo .nghe span{font-size:calc(.15*var(--f))}
-.kx .y:empty{display:none}
 .cong{margin:0 -.06em 0 .05em}
 .k .lon{font-size:clamp(50px,8.75vw,168px);margin:.12em 0 .22em}.k1 .lon{font-size:clamp(56px,9.7vw,188px)}.k .lon small{display:none}
 .lh .cong{--do:#fff;margin:0 .06em 0 0}
